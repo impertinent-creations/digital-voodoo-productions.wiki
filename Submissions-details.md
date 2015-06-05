@@ -1,4 +1,4 @@
-# ENTRY DEADLINE:  JULY 20, 2015
+# ENTRY DEADLINE:  [JULY 20, 2015](https://github.com/impertinent-creations/digital-voodoo-productions/milestones?state=open)
 
 The Graphical Web is an annual, global conference featuring new technologies of art and science that utilize open standards for presenting visual information on the web. The conference showcases best practices, new opportunities and future directions in the fast-changing world of web graphics. The event draws a broad range of attendees, from those who design and implement web standards, to artists, journalists, and data scientists, keen to understand the potential of new technologies that enrich storytelling on the web. 
 
